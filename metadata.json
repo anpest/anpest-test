@@ -1,0 +1,5 @@
+{
+  "name": "ABAP Forge",
+  "description": "An intelligent AI coding assistant specialized in SAP ABAP development. Generate modern ABAP syntax (7.40+), debug legacy code, and create CDS views or ALV reports instantly.",
+  "requestFramePermissions": []
+}
